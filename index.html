@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio</title>
+    <link rel="stylesheet" href="estilo/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <h2 class="logo">Meu Portfólio</h2>
+            <ul>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#Redes_Sociais">Redes Sociais</a></li>
+            </ul>
+        </nav>
+
+        <div class="avatar">
+            <img src="imagens/avatar.png" alt="imagem pessoal">
+        </div>
+
+        <div class="apresentacao">
+            <h1>Olá, eu sou <span>"Antonio Junior"</span></h1>
+            <p>Estudante de Desenvolvimento de Sistemas</p>
+        </div>
+    </header>
+
+    <section id="sobre">
+        <h2>Sobre Mim</h2>
+        <p>
+            Sou estudante de Desenvolvimento de Sistemas e estou aprendendo a criar
+            sites e aplicações web utilizando HTML, CSS e JavaScript.
+        </p>
+    </section>
+
+    <section id="habilidades">
+        <h2>Habilidades</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>HTML</h3>
+                <p>Estrutura de páginas web</p>
+            </div>
+
+            <div class="card">
+                <h3>CSS</h3>
+                <p>Estilização e layout</p>
+            </div>
+
+            <div class="card">
+                <h3>JavaScript</h3>
+                <p>Interatividade nas páginas</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="projetos">
+        <h2>Projetos</h2>
+
+        <div class="projeto">
+            <h3>Projeto 1</h3>
+            <p>Descrição breve do projeto.</p>
+            <button onclick="verProjeto()">Ver projeto</button>
+        </div>
+
+        <div class="projeto">
+            <h3>Projeto 2</h3>
+            <p>Descrição breve do projeto.</p>
+            <button onclick="verProjeto()">Ver projeto</button>
+        </div>
+
+    </section>
+
+    <section id="Redes_Sociais">
+        <h2>Redes Sociais</h2>
+
+        <div class="cards">
+            <a href="https://www.instagram.com/">
+                <div class="card">
+                    <img src="imagens/instagram.png" alt="logo do instagram" class="icone">
+                    <h3>Instagram</h3>
+                </div>
+            </a>
+
+            <a href="https://br.linkedin.com/?trk=guest_homepage-basic_nav-header-logo">
+            <div class="card">
+                <img src="imagens/linkedin.png" alt="logo do linkedin" class="icone">
+                <h3>Linkedin</h3>
+            </div>
+            </a>
+
+            <a href="https://github.com/?locale=pt-BR">
+            <div class="card">
+                <img src="imagens/github.png" alt="logo do github" class="icone">
+                <h3>Github</h3>
+            </div>
+            </a>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p>Meu Portfólio</p>
+    </footer>
+
+    <button id="topo">↑</button>
+
+    <script src="script/script.js"></script>
+
+</body>
+
+</html>
